@@ -14,6 +14,8 @@ Until Vue is appropriately named and publishable to npmjs.org, we are publishing
 9. Commit the deltas to the `published` branch.
 10. Push `published` branch to GitHub.
 
+**Do not rebase and force push to the `published` branch as this will remove the sha that core builds rely on**
+
 ## Update Reference in Core
 
 1. `cd Core/VersionOne.Web`
