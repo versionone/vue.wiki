@@ -1,3 +1,3 @@
 Welcome to the vue wiki!
 
-[Publish Vue](/publishing-vue.md)
+[Publish Vue](Publishing-Vue)
