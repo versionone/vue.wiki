@@ -4,6 +4,12 @@ Until Vue is appropriately named and publishable to npmjs.org, we are publishing
 2. `git checkout master`
 3. Make changes to Vue source and commit them as appropriate
      - if making SVG icon changes, be sure to run `npm run build:icons` and commit the built Icon related files
-4. Ensure your changes are valid and pass tests: `npm run lint && npm test`
-5. Once passing, we need to prepare for publishing by building Vue. This can be done with `npm run build`. This will build Vue into the root directory.
+4. Ensure your changes are valid and pass tests: `npm run lint && npm test`.
+5. Once passing, push your changes to `origin/master`.
+
+---
+DRAFT
+6. `git checkout published && git pull --rebase origin master` to update the published branch to master.
+
+we need to prepare for publishing by building Vue. This can be done with `npm run build`. This will build Vue into the root directory.
 6. 
