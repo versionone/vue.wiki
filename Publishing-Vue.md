@@ -19,8 +19,9 @@ Until Vue is appropriately named and publishable to npmjs.org, we are publishing
 ## Update Reference in Core
 
 1. `cd Core/VersionOne.Web`
-2. `rm npm-shrinkwrap.json`
-3. `./../npm install` => should install new version of Vue
-4. `./../npm shrinkwrap`
-5. Commit `npm-shrinkwrap.json` file
-6. `cd ../ && ./gulp`
+1. `../npm install` # get things installed according to current shrinkwrap
+1. `rm npm-shrinkwrap.json`
+1. `./../npm install` => should install new version of Vue
+1. `./../npm shrinkwrap`
+1. Commit `npm-shrinkwrap.json` file
+1. `cd ../ && ./gulp`
