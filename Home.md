@@ -1,3 +1,3 @@
-Welcome to the vue wiki!
+Welcome to the VersionOne UI wiki!
 
-[Publish Vue](Publishing-Vue)
+[Publishing VersionOne UI](Publishing)
