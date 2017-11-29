@@ -1,3 +1,8 @@
+# DEPRECATED
+This is the old way of publishing vue.
+
+***
+
 Until Vue is appropriately named and publishable to npmjs.org, we are publishing the built output of Vue to a specific branch in the Vue repo. Here are the steps to publish a new version of Vue while this transition is still under progress.
 
 ## Publish Vue
